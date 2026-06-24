@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Vicky - Developer</title>
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+			font-family: monospace;
+		}
+		body {
+			background-color: rgb(0, 0, 33);
+			color: white;
+		}
+
+		nav{
+			display: flex;
+			justify-content: space-around;
+			align-items: center;
+			height: 80px;
+			background-color: rgb(18, 18, 62);
+		}
+
+		nav ul{
+			display: flex;
+			justify-content: center;
+		}
+
+		nav ul li{
+			list-style: none;
+			margin: 0 23px;
+		}
+
+		nav ul li a{
+			text-decoration: none;
+			color: white;
+		}
+
+		nav ul li a:hover{
+			color: rgb(153, 153, 226);
+			font-size: 1.06rem;
+		}
+
+		main hr{
+			border: 0;
+			background: #9c97f1;
+			height: 1.2px;
+			margin: 40px 84px;
+		}
+
+		.left{
+			font-size: 1.5rem;
+		}
+
+		.firstsection{
+			display: flex;
+			justify-content: space-around;
+			align-items: center;
+			margin: 10px 0;
+		}
+
+		.firstsection > div{
+			width: 30%;
+		}
+
+		.leftsection{
+			font-size: 2rem;
+		}
+
+		.rightsection img{
+			width: 120%;
+			margin: 50px 0;
+		}
+
+		.purple{
+			color: rgb(170, 107, 228);
+		}
+
+		.text-grey{
+			color: grey;
+		}
+
+		#element{
+			color: rgb(170, 107, 228);
+		}
+
+		.secondsection{
+			max-width: 80vw;
+			margin: auto;
+			height: 80vh;
+		}
+
+		.secondsection h1{
+			font-size: 2rem;
+		}
+
+		.secondsection .box{
+			background: white;
+			width: 80vw;
+			height: 2px;
+			margin: 56px 0;
+			display: flex;
+		}
+
+		.secondsection .vertical{
+			height: 93px;
+			width: 1px;
+			background-color: white;
+			margin: 0 100px;
+		}
+
+		.image-top{
+			width: 23px;
+			position: relative;
+			top: -32px;
+			left: -9px;
+		}
+
+		.vertical-title{
+			position: relative;
+			top: 75px;
+			width: 150px;
+		}
+
+		.vertical-desc{
+			position: relative;
+			top: 86px;
+			color: grey;
+			width: 150px;
+			font-size: 9px;
+		}
+
+		footer{
+			background-color: #0e0e1a;
+			height: 90px;
+		}
+
+		.footer{
+			display: flex;
+			padding: 23px 122px;
+			justify-content: space-evenly;
+		}
+
+	</style>
+</head>
+<body>
+	<header>
+		<nav>
+			<div class="left">Vicky's Protfolio</div>
+			<div class="right"></div>
+			<ul>
+				<li><a href="index.html">Home</a></li>
+				<li><a href="index2.html">About</a></li>
+				<li><a href="index3.html">Services</a></li>
+			    <li><a href="index4.html">Projects</a></li>
+				<li><a href="index5.html">Contact Me</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main>
+		<section class="firstsection">
+			<div class="leftsection">
+				Hi My Name is <span class="purple">Vicky</span>
+				<div>and i am a Passionate</div>
+				<span id="element"></span>
+			</div>
+			<div class="rightsection">
+				<img src="programmer.jpg" alt="">
+			</div>
+		</section>
+
+		<hr>
+
+		<section class="secondsection">
+			<span class="text-grey"> What i have done so far</span>
+			<h1>Work Experience</h1>
+
+			<div class="box">
+				<div class="vertical">
+					<img class="image-top" src="developer.png" alt="">
+					<div class="vertical-title">
+						HTML Developer (2023-24)
+					</div>
+					<div class="vertical-desc">
+						I was a 6th standerd student in st.thomas and i learned how to make some
+						HTML works, and i built some small websites. Ex- register from, Magzine,
+						self portfolio, etc.., but all of them were like bair bones without css and js.
+					</div>
+				</div>
+				<div class="vertical">
+					<img class="image-top" src="developer.png" alt="">
+					<div class="vertical-title">
+						Python Developer (2024-25)
+					</div>
+					<div class="vertical-desc">
+						That was the time when i was 7th and i thought that "Enough making browing websites." 
+						and i started learing Python.I learnt python by watching a 9-Hours video in you-tube 
+						and it took me 7-9 days to complete that one video because, Obviously i was a school 
+						student!
+					</div>
+				</div>
+				<div class="vertical">
+					<img class="image-top" src="developer.png" alt="">
+					<div class="vertical-title">
+						C++ / Java Developer (2025-26)
+					</div>
+					<div class="vertical-desc">
+						And finally i steped into something through which i can create sothing good.I thought of 
+						making apps and started learing java and c++ and app cannot be runed in a browing terminal 
+						way so, we need something called GUI(Graphical User Interface)i learnt JavaFX for java and
+						OpenGL for C++, and i made some useful apps Ex- Cafe Managment System, Text-Editor, etc...
+					</div>
+				</div>
+			</div>
+
+		</section>
+	</main>
+
+	<footer>
+		<div class="footer">
+			<div class="first">
+				<h3>Vicky's Developer Portfolio</h3>
+			</div>
+		</div>
+	</footer>
+
+	<script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+	<!-- Setup and start animation! -->
+	<script>
+		var typed = new Typed('#element', {
+			strings: ['Web Developer', 'Digital Artist', 'Python Programmer', 'Video Editor.'],
+			typeSpeed: 50,
+		});
+  </script>
+</body>
+</html>
